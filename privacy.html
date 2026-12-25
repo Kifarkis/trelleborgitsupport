@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="sv" id="html-root">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzJhMTIzMCIvPjxjaXJjbGUgY3g9IjE2IiBjeT0iMTcuOCIgcj0iMTAuNCIgZmlsbD0iI2ZmN2Y1YyIvPjxwYXRoIGQ9Ik0xMy4wMSAyOEwxMy41MSAxNS41NUwxMi45MyAxNC4zMVY5LjMySDE5LjA3VjE0LjMxTDE4LjQ5IDE1LjU1TDE4Ljk5IDI4WiIgZmlsbD0iI2ZmZTNkMyIvPjxwYXRoIGQ9Ik0xNy4wOCAyOEwxNyA5LjMySDE5LjA3VjE0LjMxTDE4LjQ5IDE1LjU1TDE4Ljk5IDI4WiIgZmlsbD0iI2U4YjdhMCIvPjxwYXRoIGQ9Ik0xMi41MSA5LjE2SDE5LjQ5IiBzdHJva2U9IiNmZmY2ZjAiIHN0cm9rZS13aWR0aD0iMC43OSIvPjxwYXRoIGQ9Ik0xMy4yNiA4LjkxVjcuNjdIMTQuMzRWOC45MVpNMTguNzQgOC45MVY3LjY3SDE3LjY2VjguOTFaTTE0LjA5IDguOTFRMTQuMjYgNi4xNyAxNS40MiA1LjQyVjQuNTlIMTYuNThWNS40MlExNy43NCA2LjE3IDE3LjkxIDguOTFaIiBmaWxsPSIjZmZlM2QzIi8+PHBhdGggZD0iTTE2IDQuNzZWMi4yNyIgc3Ryb2tlPSIjZmZmNmYwIiBzdHJva2Utd2lkdGg9IjAuNTQiLz48cGF0aCBkPSJNMTQuNiAxNy4yaDF2Mi40aC0xWk0xNi42IDE3LjJoMXYyLjRoLTFaTTE1LjUgMjMuNGgxLjJ2Mi40aC0xLjJaIiBmaWxsPSIjMmExMjMwIi8+PHBhdGggZD0iTTMgMjguNEgyOSIgc3Ryb2tlPSIjN2ZkMGEwIiBzdHJva2Utd2lkdGg9IjEuOCIvPjwvc3ZnPg==">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integritetspolicy — Trelleborg IT Support</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://trelleborgitsupport.goatcounter.com; connect-src 'self' https://trelleborgitsupport.goatcounter.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self';">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="X-Frame-Options" content="DENY">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root { --bg:#2a1230; --teal:#2f8f5b; --teal-light:#7fd0a0; --accent:#ff7f5c; --accent-light:#ffb08f; --accent-l:#ffb08f; --navy:#2a1230; --text:#33203a; --muted:#63526a; --border:#eedfda; --light:#fcf6f3; }
+  *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { padding-top: 68px; font-family:'Outfit', sans-serif; color:var(--text); background:var(--light); line-height:1.7; }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(42,18,48,0.97); backdrop-filter: blur(14px); padding: 0 5vw; display: flex; align-items: center; justify-content: space-between; height: 68px; border-bottom: 1px solid rgba(255,127,92,0.1); }
+  .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .nav-brand-icon { width: 46px; height: 36px; display: flex; align-items: center; justify-content: center; }
+  .nav-brand-name { font-family:'Fraunces', Georgia, serif; color:white; font-size:1.1rem; font-weight:400; }
+  .nav-brand-text { font-family: 'Fraunces', serif; color: white; font-size: 1.15rem; font-weight: 400; }
+  .nav-brand-text span { color: var(--accent-light); font-style: italic; }
+  .nav-actions { display:flex; align-items:center; gap:12px; }
+  .lang-toggle { display:flex; background:rgba(255,255,255,0.08); border-radius:20px; padding:3px; gap:2px; }
+  .lang-btn { background: none; border: none; cursor: pointer; color: rgba(255,255,255,0.8); font-family: 'Outfit', sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em; padding: 4px 12px; border-radius: 16px; transition: all 0.2s; }
+  .lang-btn.active { background: var(--accent); color: var(--navy); }
+  .nav-cta { background: var(--accent); color: var(--navy); font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 0.85rem; padding: 9px 20px; border-radius: 6px; text-decoration: none; border: none; cursor: pointer; transition: all 0.2s; white-space: nowrap; }
+  .nav-cta:hover { opacity: 0.85; }
+  .nav-back { font-family:'Outfit', sans-serif; color:rgba(255,255,255,0.55); font-size:0.82rem; text-decoration:none; border:1px solid rgba(255,255,255,0.15); padding:6px 14px; border-radius:5px; transition:all 0.2s; }
+  .nav-back:hover { color:white; border-color:rgba(255,255,255,0.35); }
+
+  .hero { background:var(--bg); padding:52px 5vw 48px; border-bottom:1px solid rgba(255,255,255,0.06); }
+  .hero-tag { font-size:0.7rem; font-weight:600; letter-spacing:0.14em; color:var(--accent-l); text-transform:uppercase; margin-bottom:12px; display:flex; align-items:center; gap:8px; }
+  .hero-tag::before { content:''; width:18px; height:1.5px; background:var(--accent); }
+  .hero h1 { font-family:'Fraunces', Georgia, serif; font-size:clamp(2rem,4vw,3rem); color:white; font-weight:400; margin-bottom:12px; }
+  .hero p { color:rgba(255,255,255,0.8); font-size:0.95rem; }
+
+  .page { max-width:780px; margin:0 auto; padding:56px clamp(16px, 5vw, 40px) 88px; }
+  .section { overflow-wrap:anywhere; margin-bottom:44px; scroll-margin-top:92px; }
+  .section h2 { font-family:'Fraunces', Georgia, serif; font-size:1.35rem; color:var(--text); margin-bottom:14px; font-weight:400; padding-bottom:10px; border-bottom:1px solid var(--border); }
+  .section p { font-size:1rem; color:var(--muted); line-height:1.75; margin-bottom:12px; }
+  .section p:last-child { margin-bottom:0; }
+  .section p strong { color:var(--text); font-weight:600; }
+  .section ul { list-style:none; display:flex; flex-direction:column; gap:8px; margin:12px 0; }
+  .section ul li { display:flex; align-items:flex-start; gap:10px; font-size:1rem; color:var(--muted); line-height:1.6; }
+  .section ul li strong { flex-shrink:0; white-space:nowrap; }
+  .section ul li::before { content:'—'; color:var(--accent); flex-shrink:0; margin-top:1px; }
+  .highlight { background:white; border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:0 8px 8px 0; padding:18px 22px; margin:16px 0; }
+  .highlight p { font-size:1rem; }
+  .contact-box { background:var(--bg); border-radius:10px; padding:24px 28px; margin-top:20px; }
+  .contact-box p { color: rgba(255,255,255,0.88) !important; font-size:1rem; margin-bottom:6px; }
+  .contact-box p:last-child { margin-bottom:0; }
+    .contact-box strong { color: rgba(255,255,255,0.72) !important; }
+  .contact-box a { color:var(--accent-l); text-decoration:none; }
+  .contact-box a:hover { text-decoration:underline; }
+  .updated { font-size:0.9rem; color:var(--muted); margin-top:48px; padding-top:20px; border-top:1px solid var(--border); }
+
+  footer { background: #190a1d; padding: 40px 5vw 32px; color: rgba(255,255,255,0.78); font-size: 0.92rem; line-height: 1.7; }
+  .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 28px 48px; }
+  .footer-brand { display: flex; align-items: center; gap: 10px; }
+  .footer-brand-text { font-family: 'Fraunces', serif; color: rgba(255,255,255,0.78); font-size: 1.1rem; }
+  .footer-brand-text b { color: white; font-weight: 400; }
+  .footer-links { display: flex; flex-direction: column; gap: 4px; }
+  footer a { color: white; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(255,255,255,0.35); }
+  footer a:hover { text-decoration-color: white; }
+  .footer-copy { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); color: rgba(255,255,255,0.7); }
+  @media(min-width:1400px) { nav, footer { padding-left: max(5vw,calc((100vw - 1360px)/2)); padding-right: max(5vw,calc((100vw - 1360px)/2)); } }
+  @media(max-width:600px) {
+    nav { padding: 0 4vw; }
+    .nav-brand-text { display: none; }
+    .footer-inner { flex-direction: column; }
+  }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+  body { font-variant-ligatures: no-common-ligatures; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-brand">
+        <div class="nav-brand-icon">
+      <svg width="46" height="36" viewBox="0 0 92 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trelleborg IT Support" style="display:block">
+        <path d="M36 65A23 23 0 0 1 82 65Z" fill="#ff7f5c"/><path d="M36 58H82M39 51.4H79" stroke="#2a1230" stroke-width="1.8"/>
+        <path d="M12.8 65L14 35L12.6 32V20H27.4V32L26 35L27.2 65Z" fill="#d9835f"/><path d="M22.6 65L22.4 20H27.4V32L26 35L27.2 65Z" fill="#a4553f"/><path d="M11.6 19.6H28.4" stroke="#ffd2bd" stroke-width="1.9"/><path d="M13.4 19V16H16V19ZM26.6 19V16H24V19ZM15.4 19Q15.8 12.4 18.6 10.6V8.6H21.4V10.6Q24.2 12.4 24.6 19Z" fill="#ffb08f"/><path d="M20 9V3" stroke="#ffd2bd" stroke-width="1.3"/><path d="M16.6 29h2.4v-4.4h-2.4ZM21 29h2.4v-4.4h-2.4ZM18.7 44h2.6v-4.4h-2.6ZM18.7 54h2.6v-4.4h-2.6Z" fill="#ffe39a"/>
+        <path d="M57 65Q57.6 48 61.4 33H64.6Q61.6 48 62.4 65Z" fill="#c98a55"/><g transform="translate(63 33)"><path d="M0 0Q4.33 -23.23 12.58 -8.19Q3.93 -18.71 0 0ZM0 0Q-4.33 -23.23 -12.58 -8.19Q-3.93 -18.71 0 0ZM0 0Q8.56 -12.38 21.24 2Q8.62 -8.26 0 0ZM0 0Q-8.56 -12.38 -21.24 2Q-8.62 -8.26 0 0ZM0 0Q0 -22.42 3.04 -11.78Q-0.63 -18.38 0 0Z" fill="#3d9c67"/><path d="M0 0Q1.81 -22.06 6.88 -9.95Q1.19 -17.31 0 0ZM0 0Q-1.81 -22.06 -6.88 -9.95Q-1.19 -17.31 0 0ZM0 0Q6.87 -18.84 17.84 -3.33Q6.71 -13.71 0 0ZM0 0Q-6.87 -18.84 -17.84 -3.33Q-6.71 -13.71 0 0ZM0 0Q8.84 -5.39 21.6 8.65Q9.11 -0.93 0 0ZM0 0Q-8.84 -5.39 -21.6 8.65Q-9.11 -0.93 0 0Z" fill="#7fd0a0"/></g>
+        <path d="M0 66.4H92" stroke="#7fd0a0" stroke-width="2.8"/>
+      </svg>
+    </div>
+    <span class="nav-brand-text">Trelleborg <span>IT</span> Support</span>
+  </a>
+  <div class="nav-actions">
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('sv')" id="btn-sv">SV</button>
+      <button class="lang-btn" onclick="setLang('en')" id="btn-en">EN</button>
+    </div>
+    <a href="index.html#contact" class="nav-cta" data-sv="Kontakta oss" data-en="Contact us">Kontakta oss</a>
+  </div>
+</nav>
+
+<main>
+<div class="hero">
+  <div class="hero-tag" data-sv="Juridisk information" data-en="Legal information">Juridisk information</div>
+  <h1 data-sv="Integritetspolicy" data-en="Privacy Policy">Integritetspolicy</h1>
+  <p data-sv="Senast uppdaterad: 24 december 2026 &nbsp;·&nbsp; Gäller för Trelleborg IT Support" data-en="Last updated: 24 December 2026 &nbsp;·&nbsp; Applies to Trelleborg IT Support">Senast uppdaterad: 24 december 2026 &nbsp;·&nbsp; Gäller för Trelleborg IT Support</p>
+</div>
+
+<div class="page">
+
+  <div class="section" id="foretag">
+    <h2 data-sv="1. Personuppgiftsansvarig" data-en="1. Data Controller">1. Personuppgiftsansvarig</h2>
+    <p data-sv="&lt;strong&gt;Design &amp;amp; Animation i Vellinge AB&lt;/strong&gt;, org.nr 556825-4295, är personuppgiftsansvarig för den behandling av personuppgifter som beskrivs i denna policy. Trelleborg IT Support är ett namn som bolaget använder. Vi är verksamma inom Trelleborgsområdet och erbjuder lokal IT-support till privatpersoner och mindre företag." data-en="&lt;strong&gt;Design &amp;amp; Animation i Vellinge AB&lt;/strong&gt;, org. no. 556825-4295, is the data controller for the processing of personal data described in this policy. Trelleborg IT Support is a name the company uses. We operate in the Trelleborg area and provide local IT support to individuals and small businesses."><strong>Design &amp; Animation i Vellinge AB</strong>, org.nr 556825-4295, är personuppgiftsansvarig för den behandling av personuppgifter som beskrivs i denna policy. Trelleborg IT Support är ett namn som bolaget använder. Vi är verksamma inom Trelleborgsområdet och erbjuder lokal IT-support till privatpersoner och mindre företag.</p>
+    <div class="contact-box">
+      <p><strong data-sv="Företagsuppgifter och kontakt" data-en="Company details and contact">Företagsuppgifter och kontakt</strong></p>
+      <p data-sv="Design &amp; Animation i Vellinge AB" data-en="Design &amp; Animation i Vellinge AB">Design &amp; Animation i Vellinge AB</p>
+      <p data-sv="Org.nr 556825-4295 · Momsreg.nr SE556825429501" data-en="Org. no. 556825-4295 · VAT no. SE556825429501">Org.nr 556825-4295 · Momsreg.nr SE556825429501</p>
+      <p data-sv="E-post: &lt;a href='mailto:info@trelleborgitsupport.se'&gt;info@trelleborgitsupport.se&lt;/a&gt;" data-en="Email: &lt;a href='mailto:info@trelleborgitsupport.se'&gt;info@trelleborgitsupport.se&lt;/a&gt;">E-post: <a href="mailto:info@trelleborgitsupport.se">info@trelleborgitsupport.se</a></p>
+      <p data-sv="Adress: Gessievägen 122, 235 93 Vellinge" data-en="Address: Gessievägen 122, 235 93 Vellinge, Sweden">Adress: Gessievägen 122, 235 93 Vellinge</p>
+      <p data-sv="Telefon: 040 693 63 35" data-en="Phone: 040 693 63 35">Telefon: 040 693 63 35</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="2. Vilka uppgifter samlar vi in?" data-en="2. What data do we collect?">2. Vilka uppgifter samlar vi in?</h2>
+    <p data-sv="Uppgifter om dig som person samlar vi bara in när du själv lämnar dem via kontaktformuläret. Det kan röra sig om:" data-en="We only collect information about you as a person when you give it to us through the contact form. This may include:">Uppgifter om dig som person samlar vi bara in när du själv lämnar dem via kontaktformuläret. Det kan röra sig om:</p>
+    <ul>
+      <li data-sv="Namn" data-en="Name">Namn</li>
+      <li data-sv="E-postadress" data-en="Email address">E-postadress</li>
+      <li data-sv="Telefonnummer (frivilligt)" data-en="Phone number (optional)">Telefonnummer (frivilligt)</li>
+      <li data-sv="Beskrivning av ditt IT-problem eller din förfrågan" data-en="Description of your IT issue or request">Beskrivning av ditt IT-problem eller din förfrågan</li>
+      <li data-sv="Ärendekategori (t.ex. Dator &amp; Surfplatta eller WiFi &amp; Nätverk)" data-en="Issue category (e.g. Computer &amp; Tablet or WiFi &amp; Network)">Ärendekategori (t.ex. Dator &amp; Surfplatta eller WiFi &amp; Nätverk)</li>
+    </ul>
+    <p data-sv="Vi räknar besök på webbplatsen med &lt;strong&gt;GoatCounter&lt;/strong&gt;, utan cookies, för att se vad som hjälper besökarna och varifrån de kommer. Vi ser bara summor: sidor, knappar och formulär som används, hänvisande webbplats, webbläsare, skärmstorlek, land, region och språk. Din IP-adress sparas aldrig. GoatCounter drivs från Irland, med servrar i Finland och Tyskland. Rättslig grund är vårt berättigade intresse av att veta hur webbplatsen används (art. 6.1 f GDPR). Webbplatsen använder inga reklamtjänster och följer dig inte mellan webbplatser." data-en="We count visits to the website with &lt;strong&gt;GoatCounter&lt;/strong&gt;, without cookies, to see what helps visitors and where they come from. We only see totals: pages, buttons and forms used, referring site, browser, screen size, country, region and language. Your IP address is never stored. GoatCounter is run from Ireland, with servers in Finland and Germany. The legal basis is our legitimate interest in knowing how the website is used (Art. 6(1)(f) GDPR). The website uses no advertising services and does not follow you between websites.">Vi räknar besök på webbplatsen med <strong>GoatCounter</strong>, utan cookies, för att se vad som hjälper besökarna och varifrån de kommer. Vi ser bara summor: sidor, knappar och formulär som används, hänvisande webbplats, webbläsare, skärmstorlek, land, region och språk. Din IP-adress sparas aldrig. GoatCounter drivs från Irland, med servrar i Finland och Tyskland. Rättslig grund är vårt berättigade intresse av att veta hur webbplatsen används (art. 6.1 f GDPR). Webbplatsen använder inga reklamtjänster och följer dig inte mellan webbplatser.</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="3. Varför behandlar vi dina uppgifter?" data-en="3. Why do we process your data?">3. Varför behandlar vi dina uppgifter?</h2>
+    <p data-sv="Uppgifterna du lämnar i kontaktformuläret används uteslutande för att:" data-en="The data you provide is used solely to:">Uppgifterna du lämnar i kontaktformuläret används uteslutande för att:</p>
+    <ul>
+      <li data-sv="Besvara din förfrågan och ge dig ett prisförslag" data-en="Respond to your enquiry and provide a quote">Besvara din förfrågan och ge dig ett prisförslag</li>
+      <li data-sv="Boka och koordinera ett supportuppdrag" data-en="Book and coordinate a support visit">Boka och koordinera ett supportuppdrag</li>
+      <li data-sv="Följa upp utfört arbete" data-en="Follow up after completed work">Följa upp utfört arbete</li>
+    </ul>
+    <p data-sv="Den rättsliga grunden är &lt;strong&gt;berättigat intresse&lt;/strong&gt; (art. 6.1 f GDPR) — att besvara din servicebegäran — samt &lt;strong&gt;fullgörande av avtal&lt;/strong&gt; (art. 6.1 b GDPR)." data-en="The legal basis is &lt;strong&gt;legitimate interest&lt;/strong&gt; (Art. 6.1 f GDPR) — responding to your service request — and &lt;strong&gt;performance of a contract&lt;/strong&gt; (Art. 6.1 b GDPR).">Den rättsliga grunden är <strong>berättigat intresse</strong> (art. 6.1 f GDPR) — att besvara din servicebegäran — samt <strong>fullgörande av avtal</strong> (art. 6.1 b GDPR).</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="4. Formulärtjänst — Formspree" data-en="4. Form service — Formspree">4. Formulärtjänst — Formspree</h2>
+    <p data-sv="Kontaktformuläret skickar ditt meddelande via &lt;strong&gt;Formspree&lt;/strong&gt; (formspree.io), som vidarebefordrar formulärdata till vår e-postinkorg. Formspree agerar som personuppgiftsbiträde i enlighet med GDPR." data-en="The contact form sends your message via &lt;strong&gt;Formspree&lt;/strong&gt; (formspree.io), which forwards form data to our email inbox. Formspree acts as a data processor in accordance with GDPR.">Kontaktformuläret skickar ditt meddelande via <strong>Formspree</strong> (formspree.io), som vidarebefordrar formulärdata till vår e-postinkorg. Formspree agerar som personuppgiftsbiträde i enlighet med GDPR.</p>
+    <div class="highlight">
+      <p data-sv="Formspree är ett amerikanskt företag. Läs deras integritetspolicy på formspree.io/privacy." data-en="Formspree is a US company. Read their privacy policy at formspree.io/privacy.">Formspree är ett amerikanskt företag. Läs deras integritetspolicy på formspree.io/privacy.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="5. Lagring och radering" data-en="5. Retention and deletion">5. Lagring och radering</h2>
+    <p data-sv="Vi sparar dina kontaktuppgifter i vår e-postinkorg under den tid som krävs för att hantera ärendet — normalt &lt;strong&gt;högst 12 månader&lt;/strong&gt; efter avslutat uppdrag, om inte längre lagringstid krävs av bokförings- eller skatterättsliga skäl. Vi delar aldrig dina uppgifter med tredje part i marknadsföringssyfte." data-en="We retain your contact details for as long as needed to manage the case — normally &lt;strong&gt;no more than 12 months&lt;/strong&gt; after the completed job, unless a longer period is required by accounting or tax law. We never share your data with third parties for marketing.">Vi sparar dina kontaktuppgifter i vår e-postinkorg under den tid som krävs för att hantera ärendet — normalt <strong>högst 12 månader</strong> efter avslutat uppdrag, om inte längre lagringstid krävs av bokförings- eller skatterättsliga skäl. Vi delar aldrig dina uppgifter med tredje part i marknadsföringssyfte.</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="6. Typsnitt" data-en="6. Fonts">6. Typsnitt</h2>
+    <p data-sv="Typsnitten på webbplatsen levereras från webbplatsen själv. Inga typsnitt hämtas från tredje part, och inga uppgifter om ditt besök lämnas ut för att visa dem." data-en="The fonts on this website are served by the website itself. No fonts are fetched from a third party, and nothing about your visit is passed on to display them.">Typsnitten på webbplatsen levereras från webbplatsen själv. Inga typsnitt hämtas från tredje part, och inga uppgifter om ditt besök lämnas ut för att visa dem.</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="7. Cookies" data-en="7. Cookies">7. Cookies</h2>
+    <p data-sv="Denna webbplats använder &lt;strong&gt;inga cookies&lt;/strong&gt;. Webbläsaren sparar ditt språkval på den här sidan. Den räknar också hur många gånger formuläret har skickats, som skydd mot missbruk, och glömmer det när du stänger fliken. Uppgifterna stannar i din webbläsare och används inte för spårning eller profilering." data-en="This website uses &lt;strong&gt;no cookies&lt;/strong&gt;. Your browser remembers your language choice on this page. It also counts how many times the form has been sent, as protection against abuse, and forgets it when you close the tab. This stays in your browser and is not used for tracking or profiling.">Denna webbplats använder <strong>inga cookies</strong>. Webbläsaren sparar ditt språkval på den här sidan. Den räknar också hur många gånger formuläret har skickats, som skydd mot missbruk, och glömmer det när du stänger fliken. Uppgifterna stannar i din webbläsare och används inte för spårning eller profilering.</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="8. Dina rättigheter" data-en="8. Your rights">8. Dina rättigheter</h2>
+    <p data-sv="Enligt GDPR har du rätt att:" data-en="Under GDPR you have the right to:">Enligt GDPR har du rätt att:</p>
+    <ul>
+      <li data-sv="&lt;strong&gt;Begära tillgång&lt;/strong&gt; — ta del av vilka uppgifter vi behandlar om dig" data-en="&lt;strong&gt;Request access&lt;/strong&gt; — obtain information about what data we hold about you"><strong style="white-space:nowrap">Begära tillgång</strong> — ta del av vilka uppgifter vi behandlar om dig</li>
+      <li data-sv="&lt;strong&gt;Begära rättelse&lt;/strong&gt; — korrigera felaktiga uppgifter" data-en="&lt;strong&gt;Request rectification&lt;/strong&gt; — correct inaccurate data"><strong style="white-space:nowrap">Begära rättelse</strong> — korrigera felaktiga uppgifter</li>
+      <li data-sv="&lt;strong&gt;Begära radering&lt;/strong&gt; — rätten att bli glömd, under förutsättning att inga legala krav på lagring föreligger" data-en="&lt;strong&gt;Request erasure&lt;/strong&gt; — the right to be forgotten, where no legal retention requirements apply"><strong style="white-space:nowrap">Begära radering</strong> — rätten att bli glömd, under förutsättning att inga legala krav på lagring föreligger</li>
+      <li data-sv="&lt;strong&gt;Begära begränsning&lt;/strong&gt; — begränsa hur vi använder dina uppgifter" data-en="&lt;strong&gt;Request restriction&lt;/strong&gt; — limit how we use your data"><strong style="white-space:nowrap">Begära begränsning</strong> — begränsa hur vi använder dina uppgifter</li>
+      <li data-sv="&lt;strong&gt;Invända mot behandling&lt;/strong&gt; — särskilt vid behandling baserad på berättigat intresse" data-en="&lt;strong&gt;Object to processing&lt;/strong&gt; — particularly where based on legitimate interest"><strong style="white-space:nowrap">Invända mot behandling</strong> — särskilt vid behandling baserad på berättigat intresse</li>
+      <li data-sv="&lt;strong&gt;Dataportabilitet&lt;/strong&gt; — få ut dina uppgifter i ett maskinläsbart format" data-en="&lt;strong&gt;Data portability&lt;/strong&gt; — receive your data in a machine-readable format"><strong style="white-space:nowrap">Dataportabilitet</strong> — få ut dina uppgifter i ett maskinläsbart format</li>
+    </ul>
+    <p data-sv="Kontakta oss via e-post för att utöva någon av dessa rättigheter. Vi svarar inom 30 dagar." data-en="Contact us by email to exercise any of these rights. We will respond within 30 days.">Kontakta oss via e-post för att utöva någon av dessa rättigheter. Vi svarar inom 30 dagar.</p>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="9. Klagomål" data-en="9. Complaints">9. Klagomål</h2>
+    <p data-sv="Om du anser att vi behandlar dina uppgifter i strid med GDPR har du rätt att klaga till &lt;strong&gt;Integritetsskyddsmyndigheten (IMY)&lt;/strong&gt;:" data-en="If you believe we are processing your data in breach of GDPR you have the right to complain to the &lt;strong&gt;Swedish Authority for Privacy Protection (IMY)&lt;/strong&gt;:">Om du anser att vi behandlar dina uppgifter i strid med GDPR har du rätt att klaga till <strong>Integritetsskyddsmyndigheten (IMY)</strong>:</p>
+    <ul>
+      <li data-sv="Webbplats: imy.se" data-en="Website: imy.se">Webbplats: imy.se</li>
+      <li data-sv="E-post: imy@imy.se" data-en="Email: imy@imy.se">E-post: imy@imy.se</li>
+      <li data-sv="Telefon: 08-657 61 00" data-en="Phone: 08-657 61 00">Telefon: 08-657 61 00</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2 data-sv="10. Ändringar" data-en="10. Changes">10. Ändringar</h2>
+    <p data-sv="Vi kan komma att uppdatera denna policy vid behov. Den aktuella versionen publiceras alltid på denna sida med datum för senaste uppdatering." data-en="We may update this policy as needed. The current version is always published on this page with the date of the latest update.">Vi kan komma att uppdatera denna policy vid behov. Den aktuella versionen publiceras alltid på denna sida med datum för senaste uppdatering.</p>
+  </div>
+
+  <p class="updated" data-sv="Version 1.0 · 25 december 2026 · Trelleborg IT Support" data-en="Version 1.0 · 25 December 2026 · Trelleborg IT Support">Version 1.0 · 25 december 2026 · Trelleborg IT Support</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg width="46" height="36" viewBox="0 0 92 72" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trelleborg IT Support" style="display:block">
+        <path d="M36 65A23 23 0 0 1 82 65Z" fill="#ff7f5c"/><path d="M36 58H82M39 51.4H79" stroke="#2a1230" stroke-width="1.8"/>
+        <path d="M12.8 65L14 35L12.6 32V20H27.4V32L26 35L27.2 65Z" fill="#d9835f"/><path d="M22.6 65L22.4 20H27.4V32L26 35L27.2 65Z" fill="#a4553f"/><path d="M11.6 19.6H28.4" stroke="#ffd2bd" stroke-width="1.9"/><path d="M13.4 19V16H16V19ZM26.6 19V16H24V19ZM15.4 19Q15.8 12.4 18.6 10.6V8.6H21.4V10.6Q24.2 12.4 24.6 19Z" fill="#ffb08f"/><path d="M20 9V3" stroke="#ffd2bd" stroke-width="1.3"/><path d="M16.6 29h2.4v-4.4h-2.4ZM21 29h2.4v-4.4h-2.4ZM18.7 44h2.6v-4.4h-2.6ZM18.7 54h2.6v-4.4h-2.6Z" fill="#ffe39a"/>
+        <path d="M57 65Q57.6 48 61.4 33H64.6Q61.6 48 62.4 65Z" fill="#c98a55"/><g transform="translate(63 33)"><path d="M0 0Q4.33 -23.23 12.58 -8.19Q3.93 -18.71 0 0ZM0 0Q-4.33 -23.23 -12.58 -8.19Q-3.93 -18.71 0 0ZM0 0Q8.56 -12.38 21.24 2Q8.62 -8.26 0 0ZM0 0Q-8.56 -12.38 -21.24 2Q-8.62 -8.26 0 0ZM0 0Q0 -22.42 3.04 -11.78Q-0.63 -18.38 0 0Z" fill="#3d9c67"/><path d="M0 0Q1.81 -22.06 6.88 -9.95Q1.19 -17.31 0 0ZM0 0Q-1.81 -22.06 -6.88 -9.95Q-1.19 -17.31 0 0ZM0 0Q6.87 -18.84 17.84 -3.33Q6.71 -13.71 0 0ZM0 0Q-6.87 -18.84 -17.84 -3.33Q-6.71 -13.71 0 0ZM0 0Q8.84 -5.39 21.6 8.65Q9.11 -0.93 0 0ZM0 0Q-8.84 -5.39 -21.6 8.65Q-9.11 -0.93 0 0Z" fill="#7fd0a0"/></g>
+        <path d="M0 66.4H92" stroke="#7fd0a0" stroke-width="2.8"/>
+      </svg>
+      <span class="footer-brand-text"><b>Trelleborg IT</b> Support</span>
+    </div>
+    <div>
+      <div data-sv="En tjänst från Design &amp; Animation i Vellinge AB" data-en="A service from Design &amp; Animation i Vellinge AB">En tjänst från Design &amp; Animation i Vellinge AB</div>
+      <div data-sv="Lokal IT-support i Trelleborg, Skegrie, Anderslöv med omnejd" data-en="Local IT support in Trelleborg, Skegrie, Anderslöv and the surrounding area">Lokal IT-support i Trelleborg, Skegrie, Anderslöv med omnejd</div>
+    </div>
+    <div class="footer-links">
+      <a href="tel:+46406936335" data-goatcounter-click="ring-sidfoten" data-goatcounter-title="Ring, sidfoten">040 693 63 35</a>
+      <a href="mailto:info@trelleborgitsupport.se" data-goatcounter-click="mejl-sidfoten" data-goatcounter-title="Mejl, sidfoten">info@trelleborgitsupport.se</a>
+      <a href="index.html" data-sv="Tillbaka till startsidan" data-en="Back to home">Tillbaka till startsidan</a>
+      <a href="privacy.html#foretag" data-sv="Företagsuppgifter" data-en="Company details">Företagsuppgifter</a>
+    </div>
+  </div>
+  <div class="footer-copy" data-sv="© Trelleborg IT Support. Alla rättigheter förbehållna." data-en="© Trelleborg IT Support. All rights reserved.">© Trelleborg IT Support. Alla rättigheter förbehållna.</div>
+</footer>
+
+<script>
+  var currentLang = 'sv';
+  try { currentLang = localStorage.getItem('lang') || 'sv'; } catch(e) {}
+
+  function setLang(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    var els = document.querySelectorAll('[data-sv][data-en]');
+    for (var i = 0; i < els.length; i++) {
+      var el  = els[i];
+      var val = el.getAttribute('data-' + lang);
+      if (!val) continue;
+      if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+        el.placeholder = val;
+      } else {
+        el.innerHTML = val;
+      }
+    }
+    var bsv = document.getElementById('btn-sv');
+    var ben = document.getElementById('btn-en');
+    if (bsv) { bsv.classList.toggle('active', lang === 'sv'); }
+    if (ben) { ben.classList.toggle('active', lang === 'en'); }
+    try { localStorage.setItem('lang', lang); } catch(e) {}
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() { setLang(currentLang); });
+  } else {
+    setLang(currentLang);
+  }
+</script>
+<script async data-goatcounter="https://trelleborgitsupport.goatcounter.com/count" src="count.js"></script>
+</body>
+</html>
