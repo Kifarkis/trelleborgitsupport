@@ -385,6 +385,16 @@
   }
   @media(prefers-reduced-motion:reduce) { .contact-bar, .contact-bar.on { transition: none; } }
   @media print { .contact-bar { display: none; } }
+  @media(max-width:860px) {
+    .hero, .winter .hero { padding-bottom: 0; }
+    .hero-inner { gap: 0; }
+    .hero-visual { --w: clamp(368px, 62vw, 520px); display: block; position: relative; height: calc(var(--w) * 0.54); margin: 14px -5vw 0; overflow: hidden; }
+    .hero-visual svg { position: absolute; left: 50%; bottom: calc(var(--w) * -0.06); width: var(--w); max-width: none; height: auto; transform: translateX(-50%); }
+    .winter .hero-visual { height: calc(var(--w) * 0.585); }
+    .winter .hero-visual svg { bottom: calc(var(--w) * -0.015); }
+    .hero-visual .sh-node, .hero-visual .sh-link { display: none; }
+  }
+  @media(max-width:600px) { .hero-visual { margin-left: -4vw; margin-right: -4vw; } }
   .near { background: var(--light); }
   .near .services-header { margin-bottom: 40px; }
   @media(min-width:768px) { .near .services-grid { grid-template-columns: repeat(3,1fr); } }
@@ -924,6 +934,7 @@
 
       const name    = sanitise(document.getElementById('f-name').value);
       const email   = sanitise(document.getElementById('f-email').value);
+      const phone   = sanitise(document.getElementById('f-phone').value);
       const message = sanitise(document.getElementById('f-msg').value);
 
       if (name.length < 2) {
@@ -933,6 +944,10 @@
       if (!validEmail(email)) {
         showError(currentLang === 'sv' ? 'Ange en giltig e-postadress.' : 'Please enter a valid email address.');
         document.getElementById('f-email').focus(); return;
+      }
+      if (phone && (/[^0-9+()\-\s]/.test(phone) || phone.replace(/\D/g, '').length < 7)) {
+        showError(currentLang === 'sv' ? 'Kontrollera telefonnumret, eller lämna fältet tomt.' : 'Please check the phone number, or leave the field empty.');
+        document.getElementById('f-phone').focus(); return;
       }
       if (message.length < 10) {
         showError(currentLang === 'sv' ? 'Beskriv ditt problem lite mer.' : 'Please describe your issue in more detail.');
